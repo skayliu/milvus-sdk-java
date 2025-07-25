@@ -126,7 +126,7 @@
         <hadoop.version>3.3.6</hadoop.version>
         <hbase.version>1.2.0</hbase.version>
         <parquet.version>1.13.1</parquet.version>
-        <unirest.version>3.13.10</unirest.version>
+        <unirest.version>3.14.5</unirest.version>
         <snappy.version>1.1.10.5</snappy.version>
         <aws-java-sdk-s3.version>1.12.687</aws-java-sdk-s3.version>
         <minio-java-sdk.veresion>8.5.7</minio-java-sdk.veresion>
