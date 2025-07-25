@@ -114,7 +114,7 @@
         <junit.platform.version>1.1.0</junit.platform.version>
         <junit.jupiter.engine.version>5.10.1</junit.jupiter.engine.version>
         <gson.version>2.13.1</gson.version>
-        <kotlin.version>1.9.10</kotlin.version>
+        <kotlin.version>2.2.0</kotlin.version>
         <mockito.version>4.11.0</mockito.version>
         <testcontainers.version>1.19.8</testcontainers.version>
         <apache.commons.pool2.version>2.12.0</apache.commons.pool2.version>
